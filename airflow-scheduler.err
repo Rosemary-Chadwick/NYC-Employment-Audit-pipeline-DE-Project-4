@@ -1,0 +1,9 @@
+[2025-08-21 14:09:43 +0000] [81428] [INFO] Starting gunicorn 23.0.0
+[2025-08-21 14:09:43 +0000] [81428] [INFO] Listening at: http://[::]:8793 (81428)
+[2025-08-21 14:09:43 +0000] [81428] [INFO] Using worker: sync
+[2025-08-21 14:09:43 +0000] [81429] [INFO] Booting worker with pid: 81429
+[2025-08-21 14:09:43 +0000] [81434] [INFO] Booting worker with pid: 81434
+[2025-08-21 16:00:34 +0000] [81428] [INFO] Handling signal: term
+[2025-08-21 16:00:34 +0000] [81434] [INFO] Worker exiting (pid: 81434)
+[2025-08-21 16:00:34 +0000] [81429] [INFO] Worker exiting (pid: 81429)
+[2025-08-21 16:00:34 +0000] [81428] [INFO] Shutting down: Master

@@ -1,0 +1,96 @@
+2025-08-20 16:39:51,826 INFO - Task context logging is enabled
+2025-08-20 16:39:51,828 INFO - Loaded executor: SequentialExecutor
+2025-08-20 16:39:51,903 INFO - Starting the scheduler
+2025-08-20 16:39:51,905 INFO - Processing each file at most -1 times
+2025-08-20 16:39:51,910 INFO - Launched DagFileProcessorManager with pid: 3882
+2025-08-20 16:39:51,912 INFO - Adopting or resetting orphaned tasks for active dag runs
+2025-08-20 16:39:51,919 INFO - Configured default timezone UTC
+2025-08-20 16:44:38,965 INFO - Exiting gracefully upon receiving signal 15
+2025-08-20 16:44:39,113 INFO - Sending Signals.SIGTERM to group 3882. PIDs of all processes in the group: []
+2025-08-20 16:44:39,114 INFO - Sending the signal Signals.SIGTERM to group 3882
+2025-08-20 16:44:39,115 INFO - Sending the signal Signals.SIGTERM to process 3882 as process group is missing.
+2025-08-20 16:44:39,117 INFO - Sending Signals.SIGTERM to group 3882. PIDs of all processes in the group: []
+2025-08-20 16:44:39,119 INFO - Sending the signal Signals.SIGTERM to group 3882
+2025-08-20 16:44:39,121 INFO - Sending the signal Signals.SIGTERM to process 3882 as process group is missing.
+2025-08-20 16:44:39,122 INFO - Exited execute loop
+2025-08-20 16:46:16,889 INFO - Task context logging is enabled
+2025-08-20 16:46:16,891 INFO - Loaded executor: SequentialExecutor
+2025-08-20 16:46:16,992 INFO - Starting the scheduler
+2025-08-20 16:46:16,994 INFO - Processing each file at most -1 times
+2025-08-20 16:46:17,001 INFO - Launched DagFileProcessorManager with pid: 5898
+2025-08-20 16:46:17,005 INFO - Adopting or resetting orphaned tasks for active dag runs
+2025-08-20 16:46:17,013 INFO - Configured default timezone UTC
+2025-08-20 16:51:17,207 INFO - Adopting or resetting orphaned tasks for active dag runs
+2025-08-20 16:51:22,114 INFO - Exiting gracefully upon receiving signal 15
+2025-08-20 16:51:22,290 INFO - Sending Signals.SIGTERM to group 5898. PIDs of all processes in the group: []
+2025-08-20 16:51:22,292 INFO - Sending the signal Signals.SIGTERM to group 5898
+2025-08-20 16:51:22,293 INFO - Sending the signal Signals.SIGTERM to process 5898 as process group is missing.
+2025-08-20 16:51:22,295 INFO - Sending Signals.SIGTERM to group 5898. PIDs of all processes in the group: []
+2025-08-20 16:51:22,297 INFO - Sending the signal Signals.SIGTERM to group 5898
+2025-08-20 16:51:22,300 INFO - Sending the signal Signals.SIGTERM to process 5898 as process group is missing.
+2025-08-20 16:51:22,302 INFO - Exited execute loop
+2025-08-20 16:51:50,159 INFO - Task context logging is enabled
+2025-08-20 16:51:50,162 INFO - Loaded executor: SequentialExecutor
+2025-08-20 16:51:50,256 INFO - Starting the scheduler
+2025-08-20 16:51:50,259 INFO - Processing each file at most -1 times
+2025-08-20 16:51:50,265 INFO - Launched DagFileProcessorManager with pid: 7352
+2025-08-20 16:51:50,270 INFO - Adopting or resetting orphaned tasks for active dag runs
+2025-08-20 16:51:50,279 INFO - Configured default timezone UTC
+2025-08-20 16:56:50,403 INFO - Adopting or resetting orphaned tasks for active dag runs
+2025-08-20 17:01:50,490 INFO - Adopting or resetting orphaned tasks for active dag runs
+2025-08-20 17:06:50,538 INFO - Adopting or resetting orphaned tasks for active dag runs
+2025-08-20 17:11:50,608 INFO - Adopting or resetting orphaned tasks for active dag runs
+2025-08-20 17:16:50,765 INFO - Adopting or resetting orphaned tasks for active dag runs
+2025-08-20 17:21:51,073 INFO - Adopting or resetting orphaned tasks for active dag runs
+2025-08-20 17:26:51,208 INFO - Adopting or resetting orphaned tasks for active dag runs
+2025-08-20 17:31:51,397 INFO - Adopting or resetting orphaned tasks for active dag runs
+2025-08-20 17:36:51,458 INFO - Adopting or resetting orphaned tasks for active dag runs
+2025-08-20 17:41:51,574 INFO - Adopting or resetting orphaned tasks for active dag runs
+2025-08-20 17:46:51,680 INFO - Adopting or resetting orphaned tasks for active dag runs
+2025-08-20 17:51:51,878 INFO - Adopting or resetting orphaned tasks for active dag runs
+2025-08-20 17:56:52,100 INFO - Adopting or resetting orphaned tasks for active dag runs
+2025-08-20 17:59:52,879 INFO - Exiting gracefully upon receiving signal 15
+2025-08-20 17:59:53,131 INFO - Sending Signals.SIGTERM to group 7352. PIDs of all processes in the group: []
+2025-08-20 17:59:53,133 INFO - Sending the signal Signals.SIGTERM to group 7352
+2025-08-20 17:59:53,134 INFO - Sending the signal Signals.SIGTERM to process 7352 as process group is missing.
+2025-08-20 17:59:53,137 INFO - Sending Signals.SIGTERM to group 7352. PIDs of all processes in the group: []
+2025-08-20 17:59:53,139 INFO - Sending the signal Signals.SIGTERM to group 7352
+2025-08-20 17:59:53,139 INFO - Sending the signal Signals.SIGTERM to process 7352 as process group is missing.
+2025-08-20 17:59:53,141 INFO - Exited execute loop
+2025-08-21 14:09:43,773 INFO - Task context logging is enabled
+2025-08-21 14:09:43,776 INFO - Loaded executor: SequentialExecutor
+2025-08-21 14:09:43,866 INFO - Starting the scheduler
+2025-08-21 14:09:43,868 INFO - Processing each file at most -1 times
+2025-08-21 14:09:43,872 INFO - Launched DagFileProcessorManager with pid: 81430
+2025-08-21 14:09:43,875 INFO - Adopting or resetting orphaned tasks for active dag runs
+2025-08-21 14:09:43,882 INFO - Configured default timezone UTC
+2025-08-21 14:14:44,076 INFO - Adopting or resetting orphaned tasks for active dag runs
+2025-08-21 14:19:44,242 INFO - Adopting or resetting orphaned tasks for active dag runs
+2025-08-21 14:24:44,484 INFO - Adopting or resetting orphaned tasks for active dag runs
+2025-08-21 14:29:44,780 INFO - Adopting or resetting orphaned tasks for active dag runs
+2025-08-21 14:34:44,974 INFO - Adopting or resetting orphaned tasks for active dag runs
+2025-08-21 14:39:45,166 INFO - Adopting or resetting orphaned tasks for active dag runs
+2025-08-21 14:44:45,357 INFO - Adopting or resetting orphaned tasks for active dag runs
+2025-08-21 14:49:45,525 INFO - Adopting or resetting orphaned tasks for active dag runs
+2025-08-21 14:54:45,682 INFO - Adopting or resetting orphaned tasks for active dag runs
+2025-08-21 14:59:45,871 INFO - Adopting or resetting orphaned tasks for active dag runs
+2025-08-21 15:04:45,945 INFO - Adopting or resetting orphaned tasks for active dag runs
+2025-08-21 15:09:46,317 INFO - Adopting or resetting orphaned tasks for active dag runs
+2025-08-21 15:14:46,367 INFO - Adopting or resetting orphaned tasks for active dag runs
+2025-08-21 15:19:46,502 INFO - Adopting or resetting orphaned tasks for active dag runs
+2025-08-21 15:24:46,596 INFO - Adopting or resetting orphaned tasks for active dag runs
+2025-08-21 15:29:46,674 INFO - Adopting or resetting orphaned tasks for active dag runs
+2025-08-21 15:34:46,743 INFO - Adopting or resetting orphaned tasks for active dag runs
+2025-08-21 15:39:46,934 INFO - Adopting or resetting orphaned tasks for active dag runs
+2025-08-21 15:44:46,999 INFO - Adopting or resetting orphaned tasks for active dag runs
+2025-08-21 15:49:47,069 INFO - Adopting or resetting orphaned tasks for active dag runs
+2025-08-21 15:54:47,174 INFO - Adopting or resetting orphaned tasks for active dag runs
+2025-08-21 15:59:47,269 INFO - Adopting or resetting orphaned tasks for active dag runs
+2025-08-21 16:00:34,355 INFO - Exiting gracefully upon receiving signal 15
+2025-08-21 16:00:34,595 INFO - Sending Signals.SIGTERM to group 81430. PIDs of all processes in the group: []
+2025-08-21 16:00:34,598 INFO - Sending the signal Signals.SIGTERM to group 81430
+2025-08-21 16:00:34,605 INFO - Sending the signal Signals.SIGTERM to process 81430 as process group is missing.
+2025-08-21 16:00:34,608 INFO - Sending Signals.SIGTERM to group 81430. PIDs of all processes in the group: []
+2025-08-21 16:00:34,610 INFO - Sending the signal Signals.SIGTERM to group 81430
+2025-08-21 16:00:34,612 INFO - Sending the signal Signals.SIGTERM to process 81430 as process group is missing.
+2025-08-21 16:00:34,614 INFO - Exited execute loop

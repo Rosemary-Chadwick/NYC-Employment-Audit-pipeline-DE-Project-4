@@ -1,0 +1,40 @@
+{
+    "name": "NYC Government Hiring Audit Data Pipeline",
+    "build": {
+        "dockerfile": "Dockerfile", 
+        "context": ".."
+    },
+    
+    "customizations": {
+        "vscode": {
+            "extensions": [
+                "ms-python.python",
+                "ms-toolsai.jupyter",
+                "EditorConfig.EditorConfig",
+                "dbaeumer.vscode-eslint",
+                "redhat.vscode-yaml",
+                "ms-azuretools.vscode-docker",
+                "HashiCorp.terraform",
+                "innoverio.vscode-dbt-power-user",
+                "ms-vscode.remote-containers"
+            ],
+            "settings": {
+                "python.defaultInterpreterPath": "/usr/local/bin/python",
+                "python.linting.enabled": true,
+                "python.linting.pylintEnabled": true,
+                "python.formatting.provider": "black",
+                "dbt.profilesDir": "${containerWorkspaceFolder}/dbt/nyc_hiring",
+                "dbt.projectDir": "${containerWorkspaceFolder}/dbt/nyc_hiring"
+            }
+        }
+    },
+    "forwardPorts": [8080], 
+    "remoteUser": "airflow", 
+    "postCreateCommand": "python ${containerWorkspaceFolder}/_devcontainer_setup.py",
+    "mounts": [
+        "source=${localWorkspaceFolder},target=/opt/airflow,type=bind,consistency=cached"
+    ],
+    "containerEnv": {
+        "AIRFLOW_HOME": "/opt/airflow"
+    }
+}

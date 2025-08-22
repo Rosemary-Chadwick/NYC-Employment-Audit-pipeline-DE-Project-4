@@ -1,0 +1,10 @@
+version: 2
+
+sources:
+  - name: BRONZE
+    database: NYC_PROJECT4_DB
+    schema: BRONZE
+    tables:
+      - name: LIGHTCAST_JOB_POSTINGS_JOB_TITLES_BRONZE
+      - name: NYC_JOBS_BRONZE
+      - name: NYC_PAYROLL_BRONZE
